@@ -1,0 +1,16 @@
+# MedCore - Sistema de Historias Clínicas
+# Dependencias del proyecto
+
+# Framework UI
+PySide6>=6.6.0
+
+# Base de datos y autenticación (versión ligera)
+supabase>=2.0.0
+httpx>=0.26.0
+
+# Utilidades
+python-dotenv>=1.0.0
+
+# Nota: Si hay problemas con supabase, instalar:
+# pip install supabase --no-deps
+# pip install httpx postgrest realtime storage3 supabase-auth supabase-functions
